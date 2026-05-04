@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+
+# OS / system files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Local generated data — regenerate via the README instructions
+data/raw/people/*.json
+data/raw/places/*.json
+data/processed/*.jsonl
+data/processed/*.json
+data/chroma/
+
+# Keep folders so the structure is preserved
+!data/raw/people/.gitkeep
+!data/raw/places/.gitkeep
+!data/processed/.gitkeep
+!data/chroma/.gitkeep
